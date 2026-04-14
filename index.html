@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tutor de Física - Gemini & Desmos</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="https://unpkg.com/d3@7/dist/d3.min.js"></script>
+  <script src="https://unpkg.com/function-plot@1/dist/function-plot.js"></script>
+</head>
+<body>
+  <div class="app-container">
+    <div class="chat-panel">
+      <div class="chat-header">
+        <h1>Tutor de Física</h1>
+        <p>Potenciado por Gemini AI</p>
+      </div>
+      <div class="chat-history" id="chat-history">
+        <div class="message ai-message">
+          <div class="bubble">
+            ¡Hola! Soy tu tutor experto en Física I. Pregúntame sobre cinemática, dinámica o cualquier otro concepto que necesites comprender o calcular.
+          </div>
+        </div>
+      </div>
+      <div class="chat-input-area">
+        <textarea id="message-input" placeholder="Escribe tu problema de física aquí..."></textarea>
+        <button id="send-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+        </button>
+      </div>
+    </div>
+    <div class="graph-panel">
+      <div id="plot-container" style="width: 100%; height: 100%; display: flex; justify-content: center; align-items: center; color: #8c9eff;">
+        <p id="plot-placeholder">Los gráficos generados por el Tutor aparecerán aquí.</p>
+      </div>
+    </div>
+  </div>
+  <script src="renderer.js"></script>
+</body>
+</html>
